@@ -1,6 +1,6 @@
 ---
 title: How to customize your MS Collaborate experience
-description: In MS Collaborate, you have the ability to customize your experience by configuring your dashboard, determining how you would like to receiving notifications, and creating your own queries. 
+description: In MS Collaborate, you have the ability to customize your experience by configuring your dashboard, determining how you would like to receive notifications, and creating your own queries. 
 ms.date: 12/12/2017
 keywords: MS Collaborate customization, configuring notifications, dashboard customization
 ms.topic: how-to
@@ -8,13 +8,13 @@ ms.topic: how-to
 
 # How to customize your Microsoft Collaborate experience
 
-You can customize Microsoft Collaborate to better meet you needs.
+You can customize Microsoft Collaborate to better meet your needs.
 
 ## Saved Feedback queries
 
 The Feedback system in MS Collaborate has different types of saved queries.  Feedback queries are an easy way to find work items that meet the criteria you define.  You simply click on the query link and the results list will appear.  You can also save edits to an existing query or use **save as** to create a new query with a new name.
 
-You can use use the following types of queries for an engagement or program:
+You can use the following types of queries for an engagement or program:
 - **My Queries** are only available to you.  
 - **Shared Queries** are available to all users in an engagement or program, making it easier for users to have the same query results
 - **Pre-Defined Queries** are provided by the MS Collaborate system and are common queries useful to all. 

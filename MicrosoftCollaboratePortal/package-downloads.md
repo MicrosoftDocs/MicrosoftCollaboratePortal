@@ -56,7 +56,7 @@ To ensure the safety and security of Microsoft and its ecosystem, the Distributi
 
 ### Future of Distribution Manager
 
-The current Distribution Manager application will be deprecated. Our team is working on a new application that incorporated robust security measures. However, due to the extensive nature of these improvements, we currently do not have an estimated timeframe for the return of Distribution Manager.
+The current Distribution Manager application will be deprecated. Our team is working on a new application that incorporates robust security measures. However, due to the extensive nature of these improvements, we currently do not have an estimated timeframe for the return of Distribution Manager.
 
 ## Notification
 
