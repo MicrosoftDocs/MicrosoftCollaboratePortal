@@ -39,13 +39,13 @@ Perform these steps to subscribe to notifications for a specific work item.
 
 1. Open work item
 2. Click on the **Eye** icon to receive notifications (**Follow** work item).
-3. Not that icon color has changed to blue and tooltip shows *Unfollow Work Item*
+3. Note that icon color has changed to blue and tooltip shows *Unfollow Work Item*
 
 Perform these steps to unsubscribe to notifications for a specific work item.
 
 1. Open work item
 2. Click on the **Eye** icon again to cancel further notifications (**Unfollow** work item).
-3. Not that icon color has changed back to black and tooltip shows *Follow Work Item*
+3. Note that icon color has changed back to black and tooltip shows *Follow Work Item*
 
 ## How to get notified when a work item is assigned to your organization
 

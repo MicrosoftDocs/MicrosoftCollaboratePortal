@@ -16,7 +16,7 @@ Click the *Programs* list on your Dev Center dashboard to see a list of the prog
 
 ## Program Landing Pages
 
-From the **Programs** list, click on a program name to launch the landing page for the program.  Each landing page is configured and curated by the Program Owner.  The program landing page is intended to be a location where you get all essential information about the program. How it is used depends on how the Program Owner choose to implement the page.
+From the **Programs** list, click on a program name to launch the landing page for the program.  Each landing page is configured and curated by the Program Owner.  The program landing page is intended to be a location where you get all essential information about the program. How it is used depends on how the Program Owner chooses to implement the page.
 
 In addition to general text provided by the program owner, a program landing page can also contain the following features:
 - Your engagements in the program
@@ -40,7 +40,7 @@ When you open the engagement, you can see the following information:
 - the business group and program the engagement belongs to,
 - participating organizations (if any) - organizations that can see and edit feedback and content associated with the engagement,
 - the Terms of Use that apply for the engagement, including information about the agreement if it is a custom agreement,
-- a button to see a list of packages associated with the emgagement, and 
+- a button to see a list of packages associated with the engagement, and 
 - a list of feedback work items available to the engagement, including a link to create new work items and any queries saved by you or shared to the program or engagement.
 
 ## Program Shared Queries

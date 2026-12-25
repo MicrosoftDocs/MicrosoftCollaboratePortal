@@ -53,6 +53,6 @@ New work items that are available for your organization to triage and assign typ
 
 When you select a people-based drop-down, you will see the name of the users in your organizations and of the other organization name(s).  Note that any named organizations can see the work items.
 
-A work item assigned to you means it is your responsible to take action on the work item.
+A work item assigned to you means it is your responsibility to take action on the work item.
 
 **To assign a work item to Microsoft**, select the Microsoft organization in the Assigned to field.
